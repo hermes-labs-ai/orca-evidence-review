@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/v1.4.309/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "evidence-review",
+  "publisher": "hermes-labs-ai",
+  "name": "Evidence Review",
+  "version": "1.0.0",
+  "description": "Check how many evaluation cases were scored and how missing results could change the reported pass rate.",
+  "author": {
+    "name": "Hermes Labs",
+    "url": "https://hermes-labs.ai"
+  },
+  "repository": "https://github.com/hermes-labs-ai/orca-evidence-review",
+  "license": "Apache-2.0",
+  "homepage": "https://hermes-labs.ai/services#evidence-review-mcp",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "hermes-evidence-review",
+        "url": "https://hermes-labs.ai/api/mcp"
+      }
+    ]
+  }
+}
