@@ -3,9 +3,8 @@
   "manifestVersion": 2,
   "execution": "declarative",
   "id": "evidence-review",
-  "publisher": "hermes-labs-ai",
   "name": "Evidence Review",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check how many evaluation cases were scored and how missing results could change the reported pass rate.",
   "author": {
     "name": "Hermes Labs",
