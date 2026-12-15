@@ -4,7 +4,7 @@ Check how much an AI evaluation tells you when cases are missing. Evidence Revie
 
 ## Install
 
-In Orca 1.4.276 or later, turn on plugins in **Settings → Plugins**, find **Evidence Review** by **Hermes Labs**, and install and enable it. Review the Streamable HTTP address shown on approval. From the CLI you can also run `orca plugin install hermes-labs-ai/orca-evidence-review@v1.0.0`.
+In Orca 1.4.276 or later, turn on plugins in **Settings → Plugins**, find **Evidence Review** by **Hermes Labs**, and install and enable it. Review the Streamable HTTP address shown on approval. From the CLI you can also run `orca plugin install hermes-labs-ai/orca-evidence-review@v1.0.1`.
 
 Under **Settings → MCP servers → From plugins**, enable `hermes-evidence-review` for the agent and workspace you want to use. Start a new session so it picks up the server. The endpoint requires no account or API key.
 
